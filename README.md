@@ -1,6 +1,6 @@
 #  Digital Clock
 
-link: [click here to visit site](./DigitalClock.html)
+link: [click here to visit site](https://digital-clock-mu-topaz.vercel.app/)
 
 A sleek and modern digital clock application built with **HTML, CSS, and JavaScript**. It displays the current time in real-time with a beautiful dark theme and neon styling.
 
